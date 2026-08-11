@@ -17,7 +17,7 @@ console.log("Username:", username);
         //axios call it will send to backend this request via axios
     try{
     const res = await axios.post(
-  "http://localhost:5000/api/auth/login",
+  "https://chat-app-2tqa.onrender.com/api/auth/login",
   {
     username,
     password,
