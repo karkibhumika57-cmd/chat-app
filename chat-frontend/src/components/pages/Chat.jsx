@@ -32,7 +32,7 @@ function Chat() {
     }
 
     useEffect(() => {
-        socketRef.current = io("http://localhost:5000", {
+        socketRef.current = io("https://chat-app-2tqa.onrender.com", {
             auth: {
                 token: localStorage.getItem("token")
             }
@@ -42,7 +42,7 @@ function Chat() {
             const token = localStorage.getItem("token");
 
             const getoldmessage = await axios.get(
-                "http://localhost:5000/api/messages",
+                "https://chat-app-2tqa.onrender.com/api/messages",
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
