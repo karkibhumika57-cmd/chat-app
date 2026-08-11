@@ -18,7 +18,7 @@ app.use('/api/messages',messageRoutes)
 // 3. Attach Socket.io to the HTTP Server
 const io = new Server(httpServer, {
   cors: {
-    origin: "http://localhost:3000", // Change to your client's URL
+    origin: "https://chat-app-1-kirl.onrender.com", // Change to your client's URL
     methods: ["GET", "POST"]
   }
 });
